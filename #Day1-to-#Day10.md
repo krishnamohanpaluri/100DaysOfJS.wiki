@@ -1,0 +1,7 @@
+# #Day1 of JavaScript
+> 
+This repo is to announce the daily activities that I do to learn the JavaScript. As i got decently familiarized with the HTML and CSS(of course CSS is an ocean no once can learn everything) I am starting JS. HTML an CSS are just scripting tools and JS is an actual programming language and I have no prior experience in JS. However, I know bits and pieces of Python programming language but not the logic part. 
+
+As I embark on this journey, I highly appreciate the whatever the help I receive from the people who are reading this. Be it resources, be it tips and tricks or whatever it my be. I will be posting whatever I learn in this repo. I will start with simple programming syntax and then I will try a project.
+
+I will be following [freecodecamp](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/), and JavaScript Notes for Professionals (https://books.goalkicker.com/JavaScriptBook/JavaScriptNotesForProfessionals.pdf)
