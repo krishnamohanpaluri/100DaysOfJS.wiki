@@ -5,3 +5,13 @@ This repo is to announce the daily activities that I do to learn the JavaScript.
 As I embark on this journey, I highly appreciate the whatever the help I receive from the people who are reading this. Be it resources, be it tips and tricks or whatever it my be. I will be posting whatever I learn in this repo. I will start with simple programming syntax and then I will try a project.
 
 I will be following [freecodecamp](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/), and JavaScript Notes for Professionals (https://books.goalkicker.com/JavaScriptBook/JavaScriptNotesForProfessionals.pdf)
+
+***
+If you want to log two or more values, simply separate them with commas. Spaces will be automatically added
+between each argument during concatenation
+
+`
+var FirstName = "Krishnamohan"
+var SecondName= "paluri"
+console.log("First name is:", FirstNmae, "and the Second name is:", SecondName)
+`
