@@ -15,3 +15,5 @@ var FirstName = "Krishnamohan"
 var SecondName= "paluri"
 console.log("First name is:", FirstNmae, "and the Second name is:", SecondName)
 `
+
+`alret()` is a function that pop ups in the browser window to give a notification or the alerts
