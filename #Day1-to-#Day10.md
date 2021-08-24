@@ -17,3 +17,7 @@ console.log("First name is:", FirstNmae, "and the Second name is:", SecondName)
 `
 
 `alret()` is a function that pop ups in the browser window to give a notification or the alerts
+
+I've completed the Chapter 1 of the book and associated exercises in the given link in the book. Its a good start. Its been an hour I started this. 
+
+So, Let me take a break. I will start this again on #Day2
