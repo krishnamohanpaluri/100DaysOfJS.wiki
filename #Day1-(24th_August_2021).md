@@ -16,8 +16,16 @@ var SecondName= "paluri"
 console.log("First name is:", FirstNmae, "and the Second name is:", SecondName)
 `
 
-`alret()` is a function that pop ups in the browser window to give a notification or the alerts
+`alert()` is a function that pop-ups in the browser window to give notification or the alerts
 
-I've completed the Chapter 1 of the book and associated exercises in the given link in the book. Its a good start. Its been an hour I started this. 
+I've completed Chapter 1 of the book and associated exercises in the given link in the book. It's a good start. It's been an hour I started this. 
 
 So, Let me take a break. I will start this again on #Day2
+
+# #Day2
+
+***
+
+That was a big blow. I skipped a day between day1 and day2. Let me be honest here. I was lazy. Nothing urgent or nothing serious happened. I was just lazy and I feel ashamed of it. But, I got my strength back. I am going to start today which is the official day2 and will try hard to keep going. 
+
+I've finished the second chapter of the book which is about the variables. 'var name = "krishna"; ' such sort of things. I've completed the second chapter exercises. and moving on to third chapter. 
